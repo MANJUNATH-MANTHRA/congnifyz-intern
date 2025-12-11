@@ -1,0 +1,62 @@
+
+body {
+    background-color: #fff;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.box {
+    width: 400px;
+    height: 200px;
+    background-color: skyblue;
+    margin-top: 20px;
+}
+
+/* Tablets (Screen width 768px or smaller) */
+@media (max-width: 768px) {
+    body {
+        background-color: #f8f8f8;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .box {
+        width: 300px;
+        height: 150px;
+        background-color: lightgreen;
+    }
+}
+
+/* Mobile Phones (Screen width 480px or smaller) */
+@media (max-width: 480px) {
+    body {
+        background-color: #eee;
+    }
+
+    h1 {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    p {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .box {
+        width: 200px;
+        height: 120px;
+        background-color: orange;
+        margin: 20px auto;
+    }
+}

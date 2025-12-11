@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 6 - Form Validation</title>
+    <link rel="stylesheet" href="sty6.css">
+</head>
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form onsubmit="return validateForm()">
+        <div class="input-box">
+            <label>Name:</label>
+            <input type="text" id="name">
+            <small id="nameError"></small>
+        </div>
+
+        <div class="input-box">
+            <label>Email:</label>
+            <input type="text" id="email">
+            <small id="emailError"></small>
+        </div>
+
+        <div class="input-box">
+            <label>Password:</label>
+            <input type="password" id="password">
+            <small id="passwordError"></small>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script src="scr6.js"></script>
+</body>
+</html>
